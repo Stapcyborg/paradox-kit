@@ -6,8 +6,8 @@
 - Demo (1080p60): https://www.youtube.com/watch?v=lNIBPgbk-9M
 - Island Code: 5766-9907-2639
 - Website: https://unzaunza.jp/
-- Shorts playlist: ●●
-- TikTok: ●●
+- Shorts playlist: https://youtube.com/shorts/pSHGT71xmQs?feature=share
+- TikTok: https://vt.tiktok.com/ZSDrDoamy/
 
 
 ## Files
@@ -38,4 +38,5 @@
 
 ## Contact
 sh.abe@unzaunza.jp
+
 https://unzaunza.jp
